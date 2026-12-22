@@ -1,6 +1,6 @@
 # WriteKite dictionaries
 
-Spelling dictionaries from [WriteKite](https://writekite.io): 28 plain-text word lists, one general and the rest by
+Spelling dictionaries from [WriteKite](https://writekite.com): 28 plain-text word lists, one general and the rest by
 subject (legal, medical, maritime, music and more). If a spell checker or tool takes word lists, it can use them. All
 are free for any use, commercial included, but the terms differ by list. See [License](#license).
 
@@ -100,7 +100,7 @@ node scripts/check.mjs
 **The lists don't all have the same license.**
 
 - WriteKite Dictionary License: 11 lists. You must give credit. Use the words "Dictionaries by WriteKite
-  (writekite.io)", linked to https://writekite.io.
+  (writekite.com)", linked to https://writekite.com.
 - CC BY-SA: lists with a share-alike source. Wiktionary is a source of this kind. The IMA mineral list is another. The
   Unified Astronomy Thesaurus is one too. These lists ask for the same credit.
 - CC BY-SA 4.0: the combined `words.txt` and `regional.csv`.

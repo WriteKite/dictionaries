@@ -12,7 +12,7 @@ You may use, copy, change and share the lists under this license, and files buil
 use included, at no charge. You must meet these conditions:
 
 1. **Credit WriteKite.** Every product, service, website, app or extension that uses the lists, or anything built from
-   them, shows the credit "Dictionaries by WriteKite (writekite.io)", linked to https://writekite.io wherever links
+   them, shows the credit "Dictionaries by WriteKite (writekite.com)", linked to https://writekite.com wherever links
    work. The credit appears both on its about or credits screen and in its documentation. It is at least as visible as
    any other credit there. A copy you share carries the credit in its README.
 2. **Keep the notices.** A copy you share, changed or not, keeps this license, each list's `dictionary.json` with its
@@ -40,5 +40,5 @@ Astronomy is under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0
 The combined `words.txt` and `regional.csv` at the top of the repository hold every list, the share-alike ones
 included, so as a whole they are under CC BY-SA 4.0 too.
 
-WriteKite asks to be credited for these lists as "Dictionaries by WriteKite (writekite.io)", linked to
-https://writekite.io. Give that credit together with the sources the list's `dictionary.json` names.
+WriteKite asks to be credited for these lists as "Dictionaries by WriteKite (writekite.com)", linked to
+https://writekite.com. Give that credit together with the sources the list's `dictionary.json` names.
